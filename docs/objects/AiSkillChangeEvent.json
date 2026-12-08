@@ -1,8 +1,50 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 22,
+  "totalSize": 28,
   "records": [
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.ActiveAiSkillVersion"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.ActiveAiSkillVersion",
+      "QualifiedApiName": "ActiveAiSkillVersionId",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "ActiveAiSkillVersion",
+      "MasterLabel": "Active AI Skill Version",
+      "Label": "Active AI Skill Version",
+      "DataType": "参照関係(AI Skill Version)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.ActiveVersion"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.ActiveVersion",
+      "QualifiedApiName": "ActiveVersion",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "ActiveVersion",
+      "MasterLabel": "Active Version",
+      "Label": "Active Version",
+      "DataType": "テキスト(18)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
     {
       "attributes": {
         "type": "FieldDefinition",
@@ -122,6 +164,69 @@
       "MasterLabel": "Description",
       "Label": "Description",
       "DataType": "ロングテキストエリア(1024)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.IsInMyLibrary"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.IsInMyLibrary",
+      "QualifiedApiName": "IsInMyLibrary",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "IsInMyLibrary",
+      "MasterLabel": "In My Skills",
+      "Label": "In My Skills",
+      "DataType": "チェックボックス",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.LastCreatedAiSkillVersion"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.LastCreatedAiSkillVersion",
+      "QualifiedApiName": "LastCreatedAiSkillVersionId",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "LastCreatedAiSkillVersion",
+      "MasterLabel": "Last Created AI Skill Version",
+      "Label": "Last Created AI Skill Version",
+      "DataType": "参照関係(AI Skill Version)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.LastCreatedVersion"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.LastCreatedVersion",
+      "QualifiedApiName": "LastCreatedVersion",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "LastCreatedVersion",
+      "MasterLabel": "Last Created Version",
+      "Label": "Last Created Version",
+      "DataType": "テキスト(18)",
       "IsCalculated": false,
       "IsNillable": true,
       "IsIndexed": false,
@@ -269,6 +374,27 @@
       "MasterLabel": "Primary Agent Definition",
       "Label": "Primary Agent Definition",
       "DataType": "参照関係(ボット)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkillChangeEvent.PrimaryAgentLabel"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkillChangeEvent.PrimaryAgentLabel",
+      "QualifiedApiName": "PrimaryAgentLabel",
+      "EntityDefinitionId": "AiSkillChangeEvent",
+      "NamespacePrefix": null,
+      "DeveloperName": "PrimaryAgentLabel",
+      "MasterLabel": "Primary Agent Label",
+      "Label": "Primary Agent Label",
+      "DataType": "テキスト(255)",
       "IsCalculated": false,
       "IsNillable": true,
       "IsIndexed": false,

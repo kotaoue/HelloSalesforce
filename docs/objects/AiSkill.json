@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 33,
+  "totalSize": 34,
   "records": [
     {
       "attributes": {
@@ -203,8 +203,8 @@
       "EntityDefinitionId": "AiSkill",
       "NamespacePrefix": null,
       "DeveloperName": "IsInMyLibrary",
-      "MasterLabel": "Is In My Library",
-      "Label": "Is In My Library",
+      "MasterLabel": "In My Skills",
+      "Label": "In My Skills",
       "DataType": "チェックボックス",
       "IsCalculated": false,
       "IsNillable": false,
@@ -443,6 +443,27 @@
       "IsApiFilterable": true,
       "IsApiGroupable": true,
       "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AiSkill.PrimaryAgentLabel"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AiSkill.PrimaryAgentLabel",
+      "QualifiedApiName": "PrimaryAgentLabel",
+      "EntityDefinitionId": "AiSkill",
+      "NamespacePrefix": null,
+      "DeveloperName": "PrimaryAgentLabel",
+      "MasterLabel": "Primary Agent Label",
+      "Label": "Primary Agent Label",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": true,
+      "IsApiSortable": false
     },
     {
       "attributes": {

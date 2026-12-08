@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 32,
+  "totalSize": 33,
   "records": [
     {
       "attributes": {
@@ -287,8 +287,8 @@
       "EntityDefinitionId": "DataKitDeploymentLog",
       "NamespacePrefix": null,
       "DeveloperName": "DeploymentErrorCode",
-      "MasterLabel": "Deployment Error Code",
-      "Label": "Deployment Error Code",
+      "MasterLabel": "リリースエラーコード",
+      "Label": "リリースエラーコード",
       "DataType": "テキスト(25)",
       "IsCalculated": false,
       "IsNillable": true,
@@ -296,6 +296,27 @@
       "IsApiFilterable": true,
       "IsApiGroupable": true,
       "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/DataKitDeploymentLog.DeploymentIdentifier"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "DataKitDeploymentLog.DeploymentIdentifier",
+      "QualifiedApiName": "DeploymentIdentifier",
+      "EntityDefinitionId": "DataKitDeploymentLog",
+      "NamespacePrefix": null,
+      "DeveloperName": "DeploymentIdentifier",
+      "MasterLabel": "リリース識別子",
+      "Label": "リリース識別子",
+      "DataType": "ロングテキストエリア(128000)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
     },
     {
       "attributes": {
@@ -604,7 +625,7 @@
       "DeveloperName": "SubscriberOrgComponent",
       "MasterLabel": "登録者組織コンポーネント",
       "Label": "登録者組織コンポーネント",
-      "DataType": "参照関係(データレイクオブジェクト定義,データモデルオブジェクト,計算済みインサイト,データ変換,データ接続,データカスタムコード定義,データストリーム,データグラフ,セグメント,ID 解決,データ共有,有効化対象,有効化,Custom Field Definitions,Field Enrichment Definition,データクリーンルームプロバイダー,データアクション対象,データアクション,Semantic Model,検索インデックス,Analytics Visualization,Analytics ダッシュボード,分析ワークスペース,セカンダリインデックス定義,AI Retriever Definitions,データガイダンス定義,Analytics Utterance)",
+      "DataType": "参照関係(データレイクオブジェクト定義,データモデルオブジェクト,計算済みインサイト,データ変換,データ接続,データカスタムコード定義,データストリーム,データグラフ,セグメント,ID 解決,データ共有,有効化対象,有効化,Custom Field Definitions,Field Enrichment Definition,データクリーンルームプロバイダー,データアクション対象,データアクション,Semantic Model,検索インデックス,Analytics Visualization,Analytics ダッシュボード,分析ワークスペース,セカンダリインデックス定義,AI Retriever Definitions,Analytics Utterance)",
       "IsCalculated": false,
       "IsNillable": true,
       "IsIndexed": false,

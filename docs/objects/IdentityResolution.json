@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 44,
+  "totalSize": 45,
   "records": [
     {
       "attributes": {
@@ -77,8 +77,8 @@
       "EntityDefinitionId": "IdentityResolution",
       "NamespacePrefix": null,
       "DeveloperName": "DataQuality",
-      "MasterLabel": "Data Quality",
-      "Label": "Data Quality",
+      "MasterLabel": "データ品質",
+      "Label": "データ品質",
       "DataType": "ロングテキストエリア(128000)",
       "IsCalculated": false,
       "IsNillable": true,
@@ -86,6 +86,27 @@
       "IsApiFilterable": false,
       "IsApiGroupable": false,
       "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/IdentityResolution.DefaultPopulation"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "IdentityResolution.DefaultPopulation",
+      "QualifiedApiName": "DefaultPopulation",
+      "EntityDefinitionId": "IdentityResolution",
+      "NamespacePrefix": null,
+      "DeveloperName": "DefaultPopulation",
+      "MasterLabel": "Default Population",
+      "Label": "Default Population",
+      "DataType": "選択リスト",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
     },
     {
       "attributes": {
@@ -161,8 +182,8 @@
       "EntityDefinitionId": "IdentityResolution",
       "NamespacePrefix": null,
       "DeveloperName": "FailureInfo",
-      "MasterLabel": "Failure Info",
-      "Label": "Failure Info",
+      "MasterLabel": "失敗情報",
+      "Label": "失敗情報",
       "DataType": "ロングテキストエリア(128000)",
       "IsCalculated": false,
       "IsNillable": true,
@@ -329,8 +350,8 @@
       "EntityDefinitionId": "IdentityResolution",
       "NamespacePrefix": null,
       "DeveloperName": "JobRunReasons",
-      "MasterLabel": "Job Run Reasons",
-      "Label": "Job Run Reasons",
+      "MasterLabel": "ジョブ実行の理由",
+      "Label": "ジョブ実行の理由",
       "DataType": "ロングテキストエリア(128000)",
       "IsCalculated": false,
       "IsNillable": true,
@@ -833,8 +854,8 @@
       "EntityDefinitionId": "IdentityResolution",
       "NamespacePrefix": null,
       "DeveloperName": "TotalFilteredProfiles",
-      "MasterLabel": "Total Filtered Profiles",
-      "Label": "Total Filtered Profiles",
+      "MasterLabel": "条件設定済みプロファイル総数",
+      "Label": "条件設定済みプロファイル総数",
       "DataType": "数値(18、0)",
       "IsCalculated": false,
       "IsNillable": true,
@@ -875,8 +896,8 @@
       "EntityDefinitionId": "IdentityResolution",
       "NamespacePrefix": null,
       "DeveloperName": "TriggerDetails",
-      "MasterLabel": "Trigger Details",
-      "Label": "Trigger Details",
+      "MasterLabel": "トリガーの詳細",
+      "Label": "トリガーの詳細",
       "DataType": "ロングテキストエリア(128000)",
       "IsCalculated": false,
       "IsNillable": true,

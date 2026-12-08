@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 39,
+  "totalSize": 40,
   "records": [
     {
       "attributes": {
@@ -153,6 +153,27 @@
     {
       "attributes": {
         "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/ActivationTarget.ConnectionName"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "ActivationTarget.ConnectionName",
+      "QualifiedApiName": "ConnectionName",
+      "EntityDefinitionId": "ActivationTarget",
+      "NamespacePrefix": null,
+      "DeveloperName": "ConnectionName",
+      "MasterLabel": "接続名",
+      "Label": "接続名",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
         "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/ActivationTarget.ConnectionType"
       },
       "Id": "000000000000000AAA",
@@ -224,8 +245,8 @@
       "EntityDefinitionId": "ActivationTarget",
       "NamespacePrefix": null,
       "DeveloperName": "DataConConfiguration",
-      "MasterLabel": "有効化パートナー",
-      "Label": "有効化パートナー",
+      "MasterLabel": "接続名",
+      "Label": "接続名",
       "DataType": "参照関係(MC 用データコネクタ,S3 用データコネクタ,Interaction Studio 用データコネクタ,B2C Commerce 用データコネクタ,データコネクタのログイン情報,データ接続)",
       "IsCalculated": false,
       "IsNillable": true,

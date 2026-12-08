@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T21:43:43.166Z",
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
   "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
-  "totalSize": 57,
+  "totalSize": 63,
   "records": [
     {
       "attributes": {
@@ -363,6 +363,27 @@
     {
       "attributes": {
         "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.CustomDataExtensionName"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.CustomDataExtensionName",
+      "QualifiedApiName": "CustomDataExtensionName",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "CustomDataExtensionName",
+      "MasterLabel": "カスタムデータエクステンション名",
+      "Label": "カスタムデータエクステンション名",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
         "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.CustomerFileSource"
       },
       "Id": "000000000000000AAA",
@@ -374,6 +395,27 @@
       "MasterLabel": "顧客ファイルソースエンティティ名",
       "Label": "顧客ファイルソースエンティティ名",
       "DataType": "選択リスト",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.CustomFolderName"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.CustomFolderName",
+      "QualifiedApiName": "CustomFolderName",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "CustomFolderName",
+      "MasterLabel": "カスタムフォルダー名",
+      "Label": "カスタムフォルダー名",
+      "DataType": "テキスト(255)",
       "IsCalculated": false,
       "IsNillable": true,
       "IsIndexed": false,
@@ -615,6 +657,27 @@
     {
       "attributes": {
         "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.IntervalHours"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.IntervalHours",
+      "QualifiedApiName": "IntervalHours",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "IntervalHours",
+      "MasterLabel": "間隔時間",
+      "Label": "間隔時間",
+      "DataType": "数値(9、0)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
         "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.IsDeleted"
       },
       "Id": "000000000000000AAA",
@@ -646,6 +709,27 @@
       "DeveloperName": "IsRemote",
       "MasterLabel": "リモート",
       "Label": "リモート",
+      "DataType": "チェックボックス",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.IsScheduleEnabled"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.IsScheduleEnabled",
+      "QualifiedApiName": "IsScheduleEnabled",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "IsScheduleEnabled",
+      "MasterLabel": "スケジュールが有効",
+      "Label": "スケジュールが有効",
       "DataType": "チェックボックス",
       "IsCalculated": false,
       "IsNillable": false,
@@ -1046,6 +1130,48 @@
       "MasterLabel": "レコードの表示",
       "Label": "レコードの表示",
       "DataType": "参照関係(レコードの表示)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.ScheduleEligibility"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.ScheduleEligibility",
+      "QualifiedApiName": "ScheduleEligibility",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "ScheduleEligibility",
+      "MasterLabel": "スケジュールの対象資格",
+      "Label": "スケジュールの対象資格",
+      "DataType": "ロングテキストエリア(131072)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/MarketSegmentActivation.ScheduleFrequency"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "MarketSegmentActivation.ScheduleFrequency",
+      "QualifiedApiName": "ScheduleFrequency",
+      "EntityDefinitionId": "MarketSegmentActivation",
+      "NamespacePrefix": null,
+      "DeveloperName": "ScheduleFrequency",
+      "MasterLabel": "スケジュール頻度",
+      "Label": "スケジュール頻度",
+      "DataType": "選択リスト",
       "IsCalculated": false,
       "IsNillable": true,
       "IsIndexed": false,

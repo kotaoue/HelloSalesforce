@@ -1,0 +1,406 @@
+{
+  "fetchedAt": "2026-12-08T14:52:33.595Z",
+  "instanceUrl": "https://orgfarm-e70dfa8d5c-dev-ed.develop.my.salesforce.com",
+  "totalSize": 19,
+  "records": [
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.AnalyticsWorkspace"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.AnalyticsWorkspace",
+      "QualifiedApiName": "AnalyticsWorkspaceId",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "AnalyticsWorkspace",
+      "MasterLabel": "分析ワークスペース",
+      "Label": "分析ワークスペース",
+      "DataType": "主従関係(分析ワークスペース)",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": true,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.AssetType"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.AssetType",
+      "QualifiedApiName": "AssetType",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "AssetType",
+      "MasterLabel": "納入商品種別",
+      "Label": "納入商品種別",
+      "DataType": "選択リスト",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.Connection"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.Connection",
+      "QualifiedApiName": "ConnectionId",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "Connection",
+      "MasterLabel": "接続",
+      "Label": "接続",
+      "DataType": "参照関係(データ接続)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.ConnectionAttributes"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.ConnectionAttributes",
+      "QualifiedApiName": "ConnectionAttributes",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "ConnectionAttributes",
+      "MasterLabel": "接続属性",
+      "Label": "接続属性",
+      "DataType": "ロングテキストエリア(131072)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": false,
+      "IsApiGroupable": false,
+      "IsApiSortable": false
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.ConnectionName"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.ConnectionName",
+      "QualifiedApiName": "ConnectionName",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "ConnectionName",
+      "MasterLabel": "接続名",
+      "Label": "接続名",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.ConnectionType"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.ConnectionType",
+      "QualifiedApiName": "ConnectionType",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "ConnectionType",
+      "MasterLabel": "接続種別",
+      "Label": "接続種別",
+      "DataType": "選択リスト",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.CreatedBy"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.CreatedBy",
+      "QualifiedApiName": "CreatedById",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "CreatedBy",
+      "MasterLabel": "作成者",
+      "Label": "作成者",
+      "DataType": "参照関係(ユーザー)",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.CreatedDate"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.CreatedDate",
+      "QualifiedApiName": "CreatedDate",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "CreatedDate",
+      "MasterLabel": "作成日",
+      "Label": "作成日",
+      "DataType": "日付/時間",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": false,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.Id"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.Id",
+      "QualifiedApiName": "Id",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "Id",
+      "MasterLabel": "Analytics External Asset ID",
+      "Label": "Analytics External Asset ID",
+      "DataType": "参照関係()",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": true,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.IsDeleted"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.IsDeleted",
+      "QualifiedApiName": "IsDeleted",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "IsDeleted",
+      "MasterLabel": "削除",
+      "Label": "削除",
+      "DataType": "チェックボックス",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.LastModifiedBy"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.LastModifiedBy",
+      "QualifiedApiName": "LastModifiedById",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "LastModifiedBy",
+      "MasterLabel": "最終更新者",
+      "Label": "最終更新者",
+      "DataType": "参照関係(ユーザー)",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.LastModifiedDate"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.LastModifiedDate",
+      "QualifiedApiName": "LastModifiedDate",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "LastModifiedDate",
+      "MasterLabel": "最終更新日",
+      "Label": "最終更新日",
+      "DataType": "日付/時間",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": false,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.ManageableState"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.ManageableState",
+      "QualifiedApiName": "ManageableState",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "ManageableState",
+      "MasterLabel": "管理可能な状態",
+      "Label": "管理可能な状態",
+      "DataType": "選択リスト",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SourceApiName"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SourceApiName",
+      "QualifiedApiName": "SourceApiName",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SourceApiName",
+      "MasterLabel": "取得元 API 参照名",
+      "Label": "取得元 API 参照名",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SourceDataspace"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SourceDataspace",
+      "QualifiedApiName": "SourceDataspace",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SourceDataspace",
+      "MasterLabel": "ソースデータスペース",
+      "Label": "ソースデータスペース",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SourceLabel"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SourceLabel",
+      "QualifiedApiName": "SourceLabel",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SourceLabel",
+      "MasterLabel": "ソース表示ラベル",
+      "Label": "ソース表示ラベル",
+      "DataType": "テキスト(255)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SourceOrg"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SourceOrg",
+      "QualifiedApiName": "SourceOrg",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SourceOrg",
+      "MasterLabel": "ソース組織",
+      "Label": "ソース組織",
+      "DataType": "テキスト(18)",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SourceRecord"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SourceRecord",
+      "QualifiedApiName": "SourceRecord",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SourceRecord",
+      "MasterLabel": "ソースレコード",
+      "Label": "ソースレコード",
+      "DataType": "テキスト(18)",
+      "IsCalculated": false,
+      "IsNillable": true,
+      "IsIndexed": false,
+      "IsApiFilterable": true,
+      "IsApiGroupable": true,
+      "IsApiSortable": true
+    },
+    {
+      "attributes": {
+        "type": "FieldDefinition",
+        "url": "/services/data/v68.0/tooling/sobjects/FieldDefinition/AnalyticsExternalAsset.SystemModstamp"
+      },
+      "Id": "000000000000000AAA",
+      "DurableId": "AnalyticsExternalAsset.SystemModstamp",
+      "QualifiedApiName": "SystemModstamp",
+      "EntityDefinitionId": "AnalyticsExternalAsset",
+      "NamespacePrefix": null,
+      "DeveloperName": "SystemModstamp",
+      "MasterLabel": "System Modstamp",
+      "Label": "System Modstamp",
+      "DataType": "日付/時間",
+      "IsCalculated": false,
+      "IsNillable": false,
+      "IsIndexed": true,
+      "IsApiFilterable": true,
+      "IsApiGroupable": false,
+      "IsApiSortable": true
+    }
+  ]
+}
