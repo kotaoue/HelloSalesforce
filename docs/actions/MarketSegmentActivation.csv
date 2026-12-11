@@ -16,7 +16,9 @@ Id,DurableId,QualifiedApiName,EntityDefinitionId,NamespacePrefix,DeveloperName,M
 000000000000000AAA,MarketSegmentActivation.CreatedDate,CreatedDate,MarketSegmentActivation,,CreatedDate,作成日,作成日,日付/時間,false,false,true,true,false,true
 000000000000000AAA,MarketSegmentActivation.CuratedEntity,CuratedEntityId,MarketSegmentActivation,,CuratedEntity,選定データモデルエンティティ,選定データモデルエンティティ,参照関係(データモデルオブジェクト),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.CuratedEntityName,CuratedEntityName,MarketSegmentActivation,,CuratedEntityName,選定データモデルエンティティ名,選定データモデルエンティティ名,テキスト(255),false,true,false,true,true,true
+000000000000000AAA,MarketSegmentActivation.CustomDataExtensionName,CustomDataExtensionName,MarketSegmentActivation,,CustomDataExtensionName,カスタムデータエクステンション名,カスタムデータエクステンション名,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.CustomerFileSource,CustomerFileSource,MarketSegmentActivation,,CustomerFileSource,顧客ファイルソースエンティティ名,顧客ファイルソースエンティティ名,選択リスト,false,true,false,true,true,true
+000000000000000AAA,MarketSegmentActivation.CustomFolderName,CustomFolderName,MarketSegmentActivation,,CustomFolderName,カスタムフォルダー名,カスタムフォルダー名,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.DataGraph,DataGraphId,MarketSegmentActivation,,DataGraph,データグラフ,データグラフ,参照関係(データグラフ定義),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.DataGraphName,DataGraphName,MarketSegmentActivation,,DataGraphName,データグラフ,データグラフ,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.DataGraphPath,DataGraphPath,MarketSegmentActivation,,DataGraphPath,有効化データグラフパス,有効化データグラフパス,ロングテキストエリア(4096),false,true,false,false,false,false
@@ -28,8 +30,10 @@ Id,DurableId,QualifiedApiName,EntityDefinitionId,NamespacePrefix,DeveloperName,M
 000000000000000AAA,MarketSegmentActivation.EndDate,EndDate,MarketSegmentActivation,,EndDate,有効化処理の終了日,有効化処理の終了日,日付/時間,false,true,false,true,false,true
 000000000000000AAA,MarketSegmentActivation.Id,Id,MarketSegmentActivation,,Id,区分有効化 ID,区分有効化 ID,参照関係(),false,false,true,true,true,true
 000000000000000AAA,MarketSegmentActivation.IdentityProviderDetails,IdentityProviderDetails,MarketSegmentActivation,,IdentityProviderDetails,ID プロバイダーの詳細,ID プロバイダーの詳細,ロングテキストエリア(131072),false,true,false,false,false,false
+000000000000000AAA,MarketSegmentActivation.IntervalHours,IntervalHours,MarketSegmentActivation,,IntervalHours,間隔時間,間隔時間,数値(9、0),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.IsDeleted,IsDeleted,MarketSegmentActivation,,IsDeleted,削除,削除,チェックボックス,false,false,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.IsRemote,IsRemote,MarketSegmentActivation,,IsRemote,リモート,リモート,チェックボックス,false,false,false,true,true,true
+000000000000000AAA,MarketSegmentActivation.IsScheduleEnabled,IsScheduleEnabled,MarketSegmentActivation,,IsScheduleEnabled,スケジュールが有効,スケジュールが有効,チェックボックス,false,false,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.LastActivationStatusDateTime,LastActivationStatusDateTime,MarketSegmentActivation,,LastActivationStatusDateTime,有効化状況最終更新日,有効化状況最終更新日,日付/時間,false,true,false,true,false,true
 000000000000000AAA,MarketSegmentActivation.LastActivationStatusErrorCode,LastActivationStatusErrorCode,MarketSegmentActivation,,LastActivationStatusErrorCode,有効化状況エラーコード,有効化状況エラーコード,選択リスト,false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.LastModifiedBy,LastModifiedById,MarketSegmentActivation,,LastModifiedBy,最終更新者,最終更新者,参照関係(ユーザー),false,false,false,true,true,true
@@ -49,6 +53,8 @@ Id,DurableId,QualifiedApiName,EntityDefinitionId,NamespacePrefix,DeveloperName,M
 000000000000000AAA,MarketSegmentActivation.PlatformName,PlatformName,MarketSegmentActivation,,PlatformName,プラットフォーム名,プラットフォーム名,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.RecordCount,RecordCount,MarketSegmentActivation,,RecordCount,有効化レコード件数,有効化レコード件数,数値(18、0),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.RecordVisibility,RecordVisibilityId,MarketSegmentActivation,,RecordVisibility,レコードの表示,レコードの表示,参照関係(レコードの表示),false,true,false,true,true,true
+000000000000000AAA,MarketSegmentActivation.ScheduleEligibility,ScheduleEligibility,MarketSegmentActivation,,ScheduleEligibility,スケジュールの対象資格,スケジュールの対象資格,ロングテキストエリア(131072),false,true,false,false,false,false
+000000000000000AAA,MarketSegmentActivation.ScheduleFrequency,ScheduleFrequency,MarketSegmentActivation,,ScheduleFrequency,スケジュール頻度,スケジュール頻度,選択リスト,false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.SourceDmo,SourceDmoId,MarketSegmentActivation,,SourceDmo,データモデルオブジェクト,データモデルオブジェクト,参照関係(データモデルオブジェクト),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.SourceDmoApiName,SourceDmoApiName,MarketSegmentActivation,,SourceDmoApiName,ソース DMO API 参照名,ソース DMO API 参照名,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,MarketSegmentActivation.StartDate,StartDate,MarketSegmentActivation,,StartDate,有効化処理の開始日,有効化処理の開始日,日付/時間,false,true,false,true,false,true

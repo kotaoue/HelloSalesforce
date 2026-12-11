@@ -6,10 +6,11 @@ Id,DurableId,QualifiedApiName,EntityDefinitionId,NamespacePrefix,DeveloperName,M
 000000000000000AAA,ActivationTarget.AudienceLatestDmoName,AudienceLatestDmoName,ActivationTarget,,AudienceLatestDmoName,オーディエンス最新 DMO,オーディエンス最新 DMO,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.AuditDmo,AuditDmoId,ActivationTarget,,AuditDmo,監査 DMO,監査 DMO,参照関係(データモデルオブジェクト),false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.AuditDmoName,AuditDmoName,ActivationTarget,,AuditDmoName,監査 DMO,監査 DMO,テキスト(255),false,true,false,true,true,true
+000000000000000AAA,ActivationTarget.ConnectionName,ConnectionName,ActivationTarget,,ConnectionName,接続名,接続名,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.ConnectionType,ConnectionType,ActivationTarget,,ConnectionType,プラットフォーム,プラットフォーム,選択リスト,false,false,false,true,true,true
 000000000000000AAA,ActivationTarget.CreatedBy,CreatedById,ActivationTarget,,CreatedBy,作成者,作成者,参照関係(ユーザー),false,false,true,true,true,true
 000000000000000AAA,ActivationTarget.CreatedDate,CreatedDate,ActivationTarget,,CreatedDate,作成日,作成日,日付/時間,false,false,true,true,false,true
-000000000000000AAA,ActivationTarget.DataConConfiguration,DataConConfigurationId,ActivationTarget,,DataConConfiguration,有効化パートナー,有効化パートナー,"参照関係(MC 用データコネクタ,S3 用データコネクタ,Interaction Studio 用データコネクタ,B2C Commerce 用データコネクタ,データコネクタのログイン情報,データ接続)",false,true,false,true,true,true
+000000000000000AAA,ActivationTarget.DataConConfiguration,DataConConfigurationId,ActivationTarget,,DataConConfiguration,接続名,接続名,"参照関係(MC 用データコネクタ,S3 用データコネクタ,Interaction Studio 用データコネクタ,B2C Commerce 用データコネクタ,データコネクタのログイン情報,データ接続)",false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.Description,Description,ActivationTarget,,Description,説明,説明,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.ExportToDirectory,ExportToDirectory,ActivationTarget,,ExportToDirectory,エクスポート先ディレクトリ,エクスポート先ディレクトリ,テキスト(255),false,true,false,true,true,true
 000000000000000AAA,ActivationTarget.ExportToEndpoint,ExportToEndpoint,ActivationTarget,,ExportToEndpoint,エクスポート先エンドポイント,エクスポート先エンドポイント,テキスト(255),false,true,false,true,true,true
